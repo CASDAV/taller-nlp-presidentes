@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info  
+
+# Virtual environments
+.venv
+
+# jupyter
+.ipynb_checkpoints/
+
+# Salidas del análisis
+outputs/
+*.png
+
+# editor / SO
+.DS_Store

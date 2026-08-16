@@ -1,0 +1,27 @@
+[project]
+name = "taller-nlp-presidentes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "es-core-news-md",
+    "matplotlib>=3.11.1",
+    "networkx>=3.6.1",
+    "nltk>=3.10.3",
+    "open-corpus-co-es>=0.1.1a2",
+    "pandas>=3.0.5",
+    "spacy>=3.8.15",
+    "textdescriptives>=2.8.2",
+    "textstat>=0.7.13",
+    "wordcloud>=1.9.6",
+]
+
+[tool.uv.sources]
+es-core-news-md = { url = "https://github.com/explosion/spacy-models/releases/download/es_core_news_md-3.8.0/es_core_news_md-3.8.0-py3-none-any.whl" }
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "nbstripout>=0.9.1",
+]
